@@ -56,13 +56,7 @@ pip install -r requirements.txt
 
 4. Configure as variáveis de ambiente:
 
-Copie o arquivo `.env.example` para `.env` e configure:
-
-```bash
-cp .env.example .env
-```
-
-Edite o arquivo `.env` com suas configurações:
+Crie um arquivo `.env` na raiz do projeto com suas configurações:
 
 ```env
 # Banco de Dados
@@ -122,7 +116,6 @@ EscalAI_server/
 │   └── lesao_xgb_model.pkl  # Modelo ML treinado
 ├── data_analysis/        # Scripts R de análise de dados
 ├── requirements.txt      # Dependências Python
-├── .env.example         # Template de configuração
 └── README.md            # Este arquivo
 ```
 
