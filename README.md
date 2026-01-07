@@ -200,7 +200,6 @@ Para mais detalhes, veja o arquivo [LICENSE](LICENSE).
 ## Contato
 
 **Autor**: Diego Malta  
-**Instituição**: [Sua Instituição]  
 **Ano**: 2025
 
 ## Contribuições
